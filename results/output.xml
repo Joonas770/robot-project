@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.11.9 on win32)" generated="2026-11-30T10:33:56.408025" rpa="false" schemaversion="5">
+<suite id="s1" name="Cart" source="C:\Users\joona\Documents\Functional-Testing\robot-project\tests\cart.robot">
+<test id="s1-t1" name="Test-11: Removing items from the shopping cart" line="8">
+<kw name="Open the Swag Labs website" owner="common_keywords">
+<kw name="Open Available Browser" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:10.809108" level="INFO">Downloaded webdriver to: C:\Users\joona\AppData\Local\robocorp\webdrivers\.wdm\drivers\chromedriver\win64\158.0.8127\chromedriver-win64/chromedriver.exe</msg>
+<msg time="2026-11-30T10:34:10.870135" level="INFO">Webdriver version taken into use: ChromeDriver 158.0.8127.88 (0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e-refs/branch-heads/8127_36@{#32})
+</msg>
+<msg time="2026-11-30T10:34:10.886232" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<msg time="2026-11-30T10:34:12.424702" level="INFO">Created Chrome browser (version 158.0.8127) with arguments: --incognito --disable-dev-shm-usage --disable-web-security --allow-running-insecure-content --no-sandbox</msg>
+<msg time="2026-11-30T10:34:12.426223" level="INFO" html="true">&lt;p&gt;Attempted combinations:&lt;/p&gt;&lt;div class="doc"&gt;&lt;table&gt;&lt;tr&gt;&lt;th&gt;Browser&lt;/th&gt;&lt;th&gt;Download&lt;/th&gt;&lt;th&gt;Error&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Chrome&lt;/td&gt;&lt;td&gt;False&lt;/td&gt;&lt;td&gt;Message: Webdriver executable 'chromedriver' is not in PATH (with disabled Selenium Manager)
+&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Chrome&lt;/td&gt;&lt;td&gt;True&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;</msg>
+<msg time="2026-11-30T10:34:12.426223" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${URL}</arg>
+<arg>options=add_argument("--incognito")</arg>
+<doc>Attempts to open a browser on the user's device from a set of
+supported browsers. Automatically downloads a corresponding webdriver
+if none is already installed.</doc>
+<status status="PASS" start="2026-11-30T10:33:57.896619" elapsed="15.048990"/>
+</kw>
+<status status="PASS" start="2026-11-30T10:33:57.894421" elapsed="15.051188"/>
+</kw>
+<kw name="Log In" owner="common_keywords">
+<kw name="Input Text" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:12.953107" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T10:34:12.953107" elapsed="0.247327"/>
+</kw>
+<kw name="Input Password" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:13.201451" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-11-30T10:34:13.255916" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T10:34:13.200434" elapsed="0.154678"/>
+</kw>
+<kw name="Click Element" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:13.355112" level="INFO">Clicking element 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T10:34:13.355112" elapsed="0.125382"/>
+</kw>
+<status status="PASS" start="2026-11-30T10:34:12.945609" elapsed="0.534885"/>
+</kw>
+<kw name="Add Items">
+<kw name="Click Element" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:13.480494" level="INFO">Clicking element 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id:add-to-cart-sauce-labs-backpack</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T10:34:13.480494" elapsed="0.195479"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="RPA.Browser.Selenium">
+<arg>id:remove-sauce-labs-backpack</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-30T10:34:13.675973" elapsed="0.034721"/>
+</kw>
+<kw name="Click Element" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:13.710694" level="INFO">Clicking element 'id:add-to-cart-sauce-labs-bike-light'.</msg>
+<arg>id:add-to-cart-sauce-labs-bike-light</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T10:34:13.710694" elapsed="0.099811"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="RPA.Browser.Selenium">
+<arg>id:remove-sauce-labs-bike-light</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-30T10:34:13.816481" elapsed="0.026818"/>
+</kw>
+<kw name="Element Text Should Be" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:13.844346" level="INFO">Verifying element 'class:shopping_cart_badge' contains exact text '2'.</msg>
+<arg>class:shopping_cart_badge</arg>
+<arg>2</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-11-30T10:34:13.843299" elapsed="0.033788"/>
+</kw>
+<status status="PASS" start="2026-11-30T10:34:13.480494" elapsed="0.396593"/>
+</kw>
+<kw name="Open Cart">
+<kw name="Click Element" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:13.879647" level="INFO">Clicking element 'class:shopping_cart_link'.</msg>
+<arg>class:shopping_cart_link</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T10:34:13.879135" elapsed="0.115981"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="RPA.Browser.Selenium">
+<arg>cart.html</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-11-30T10:34:13.995116" elapsed="0.009756"/>
+</kw>
+<kw name="Page Should Contain" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:14.028074" level="INFO">Current page contains text 'Sauce Labs Backpack'.</msg>
+<arg>${backpack}[name]</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-11-30T10:34:14.006243" elapsed="0.021831"/>
+</kw>
+<kw name="Page Should Contain" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:14.058375" level="INFO">Current page contains text 'Sauce Labs Bike Light'.</msg>
+<arg>${bikelight}[name]</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-11-30T10:34:14.029072" elapsed="0.029303"/>
+</kw>
+<status status="PASS" start="2026-11-30T10:34:13.878121" elapsed="0.180254"/>
+</kw>
+<kw name="Remove Item">
+<kw name="Click Element" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:14.060380" level="INFO">Clicking element 'id:remove-sauce-labs-backpack'.</msg>
+<arg>id:remove-sauce-labs-backpack</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-30T10:34:14.060380" elapsed="0.122192"/>
+</kw>
+<status status="PASS" start="2026-11-30T10:34:14.059376" elapsed="0.123196"/>
+</kw>
+<kw name="Verification">
+<kw name="Page Should Not Contain" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:14.217200" level="INFO">Current page does not contain text 'Sauce Labs Backpack'.</msg>
+<arg>${backpack}[name]</arg>
+<doc>Verifies the current page does not contain ``text``.</doc>
+<status status="PASS" start="2026-11-30T10:34:14.184586" elapsed="0.032614"/>
+</kw>
+<kw name="Page Should Contain" owner="RPA.Browser.Selenium">
+<msg time="2026-11-30T10:34:14.234871" level="INFO">Current page contains text 'Sauce Labs Bike Light'.</msg>
+<arg>${bikelight}[name]</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-11-30T10:34:14.217200" elapsed="0.017671"/>
+</kw>
+<status status="PASS" start="2026-11-30T10:34:14.183578" elapsed="0.051293"/>
+</kw>
+<status status="PASS" start="2026-11-30T10:33:57.893164" elapsed="16.342757"/>
+</test>
+<doc>Shopping cart functionality testing</doc>
+<status status="PASS" start="2026-11-30T10:33:56.413223" elapsed="17.824025"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Cart" id="s1" pass="1" fail="0" skip="0">Cart</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
